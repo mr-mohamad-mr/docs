@@ -20,14 +20,14 @@ The [markdown syntax](https://www.markdownguide.org/basic-syntax/#images) lets y
 ![Description of the image](/path/image.jpg)
 ```
 
-Always include descriptive alt text so readers using assistive technology can understand the image. Image files must be less than 20 MB. For larger files, host the image on a service like [Cloudinary](https://cloudinary.com/) or [S3](https://aws.amazon.com/s3/) and use its URL.
+Informative images need descriptive alt text so readers using assistive technology can understand them. Decorative images should use empty alt text (`alt=""`) so assistive technology skips them. Image files must be less than 20 MB. For larger files, host the image on a service like [Cloudinary](https://cloudinary.com/) or [S3](https://aws.amazon.com/s3/) and use its URL.
 
 ### Using embeds
 
 For more control over image display, use an HTML `img` element:
 
 ```html
-<img height="200" src="/path/image.jpg" />
+<img height="200" src="/path/image.jpg" alt="Description of the image" />
 ```
 
 ## Embeds and HTML elements
